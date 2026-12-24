@@ -1,0 +1,11 @@
+services:
+  api:
+    build: ../backend
+    env_file: .env
+    volumes:
+      - lucyniubi_data:/data
+    ports:
+      - "127.0.0.1:8000:8000"
+    restart: unless-stopped
+volumes:
+  lucyniubi_data:
